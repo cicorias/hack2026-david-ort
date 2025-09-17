@@ -29,6 +29,25 @@
         "RUST_BACKTRACE": "1"
       },
       "preLaunchTask": "rust: cargo build --example object_detection_example"
+    },
+    {
+      "name": "Debug (MSVC) Windows object_detection_example",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "windows": {
+        "program": "${workspaceFolder}/target/debug/examples/object_detection_example.exe"
+      },
+      "program": "${workspaceFolder}/target/debug/examples/object_detection_example",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "environment": [
+        {
+          "name": "RUST_BACKTRACE",
+          "value": "1"
+        }
+      ],
+      "preLaunchTask": "rust: cargo build --example object_detection_example (win)"
     }
   ]
 }

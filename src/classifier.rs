@@ -490,6 +490,8 @@ impl VisionClassifier {
                                 let w = data[base_idx + 2];
                                 let h = data[base_idx + 3];
                                 let confidence = data[base_idx + 4];
+                                #[cfg(debug_assertions)]
+                                dbg!(&confidence);
                                 
                                 if confidence > 0.01 { // Basic confidence filter
                                     // Convert to absolute coordinates
